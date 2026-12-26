@@ -33,8 +33,8 @@ Each part is developed in its own notebook, then all parts are merged into the f
 ## Progress
 
 - [x] Setup
-- [ ] Part 1
-- [ ] Part 2
+- [x] Part 1
+- [x] Part 2
 - [ ] Part 3
 - [ ] Part 4
 - [ ] Final notebook

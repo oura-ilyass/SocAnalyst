@@ -38,8 +38,8 @@ RANDOM_STATE = 42
 np.random.seed(RANDOM_STATE)
 
 # ---------------------------------------------------------------- data
-train = pd.read_csv("data/UNSW_NB15_training-set.csv")
-test = pd.read_csv("data/UNSW_NB15_testing-set.csv")
+train = pd.read_csv("../data/UNSW_NB15_training-set.csv")
+test = pd.read_csv("../data/UNSW_NB15_testing-set.csv")
 num_cols = train.drop(columns=["id", "proto", "service", "state", "attack_cat", "label"]).columns.tolist()
 
 # ---------------------------------------------------------------- preprocessing
